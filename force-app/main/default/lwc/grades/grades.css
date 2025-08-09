@@ -1,0 +1,115 @@
+.body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f7f9fc;
+  display:flex;
+ 
+  gap:40px;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+
+
+
+/* Base styles for all headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+  color: #0d1c3d; /* Dark navy for a professional look */
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+/* Specific heading sizes */
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 6px;
+}
+
+h1 .heading{
+  font-size: 2rem;
+  font-weight: 700;
+  padding-bottom: 6px;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1e3a8a; /* Slightly brighter for sub-sections */
+}
+
+h3 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+h4 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #4b5563;
+}
+
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #0d1c3d;
+}
+
+
+
+.content-center {
+  display: flex;
+  flex-direction: column;      /* Stack h1 and container */
+  align-items: center;         /* Center each item horizontally */
+  gap: 20px;
+}
+.containers {
+  max-width: 700px;
+  margin-left:180px;
+  background: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #0d1c3d;
+  margin-bottom: 20px;
+}
+
+.grade-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 18px;
+}
+
+.grade-table th, .grade-table td {
+  padding: 12px 16px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.grade {
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+
+
+.gradecss {
+  background-color: #f44336;
+  color: white;
+  width:70px;
+}

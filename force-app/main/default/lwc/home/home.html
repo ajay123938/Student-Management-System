@@ -1,0 +1,22 @@
+<template >
+
+  <template if:true={student.data}>
+   <div class="main-content">
+    <div class="header">
+      <h1>INSTITUTE OF ENGINEERING</h1>
+      <div class="subheading">Welcome,{student.data.fields.Name.value}!<br/>
+        You haven’t enrolled in any subjects yet</div>
+    </div>
+
+    <div class="enroll-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Enroll Icon">
+      <div class="enroll-text">
+        <h2>Enroll Now</h2>
+        <p>Start enrolling in your courses by clicking the button below.</p>
+        <button class="enroll-button" onclick={handleclick}>Enroll Now</button>
+      </div>
+    </div>
+  </div>
+
+  </template>
+</template>

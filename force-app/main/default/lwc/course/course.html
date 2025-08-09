@@ -1,0 +1,35 @@
+<template>
+
+     <div class='subjectContainer'>
+    <h1>Subjects</h1>
+        <div class="subject-section">
+          <h3>Enrolled Subjects </h3>
+          <ul id="enrolledList">
+             <template if:true={student}>
+          
+            <template for:each={student} for:item="subject">
+               <template if:true={subject.Course__r}>
+               <li onclick={handleclicksub} data-component={subject.Course__r.Id} key={subject.Id}>{subject.Course__r.Name}</li>
+            </template>
+               </template>
+           </template>
+            
+          </ul>
+        </div>
+        <div class="subject-section">
+          <h3>Available but Not Enrolled</h3>
+          <ul id="notEnrolledList">
+           <template if:true={course}>
+              <template for:each={course} for:item="subject">
+              
+               <li key={subject.Id}>{subject.Name}
+               <form> <button data-component={subject.Id} onclick={handleclick}>Enroll</button></form>
+               </li>
+          
+               </template>
+           </template>
+          </ul>
+        </div>
+        
+      </div>
+</template>

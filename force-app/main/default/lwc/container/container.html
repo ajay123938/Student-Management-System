@@ -1,0 +1,14 @@
+<template>
+<div class='container'>
+    <c-sidebar ondashboardclick={handledashboardclick}></c-sidebar>
+    
+    <template lwc:if={home}><c-home ontaketosubject={handledashboardclick} ></c-home></template>
+    <template lwc:if={course}><c-course oncoursedetail={handledashboardclick}></c-course></template>
+    <template lwc:if={attendance}><c-attendance></c-attendance></template>
+    <template lwc:if={detail}><c-coursedetail recordid={corid}></c-coursedetail></template>
+    <template lwc:if={grades}><c-grades></c-grades></template>
+      </div>
+   
+  
+   
+</template>

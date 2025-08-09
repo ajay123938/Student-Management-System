@@ -1,0 +1,40 @@
+<template>
+  <div class="body">
+
+    <c-course-wise-grades></c-course-wise-grades>
+
+    <div class="content-center">
+      <h1 class="heading">Student Performance</h1>
+
+      <template lwc:if={ExamResultsWeekly}>
+        <div class="containers">
+          <h1>Weekly Grades</h1>
+          <table class="grade-table">
+            <thead>
+              <tr>
+                <th>Week</th>
+                <th>Marks</th>
+                <th>Percent (%)</th>
+                <th>Grade</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody>
+              <template for:each={ExamResultsWeekly} for:item="ExamResult">
+                <tr key={ExamResult.Id}>
+                  <template lwc:if={ExamResult.Weekly_Test__r}>
+                    <td>{ExamResult.Weekly_Test__r.Name}</td>
+                  </template>
+                  <td>{ExamResult.Mark__c}</td>
+                  <td>{ExamResult.Percent__c}%</td>
+                  <td class="grade gradecss">{ExamResult.Grade__c}</td>
+                  <td>{ExamResult.Date__c}</td>
+                </tr>
+              </template>
+            </tbody>
+          </table>
+        </div>
+      </template>
+    </div>
+  </div>
+</template>

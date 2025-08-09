@@ -1,0 +1,14 @@
+<template>
+     <div class="card">
+
+  <div class="card-body">
+   <template lwc:if={enrollment}>
+    <template for:each={enrollment} for:item='courses'>
+    <button key={courses.Id} class="card-btn" id={courses.Course__r.Name}>{courses.Course__r.Name}</button>
+    </template>
+    </template>
+  </div>
+</div>
+
+
+</template>
